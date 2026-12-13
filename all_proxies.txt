@@ -1,11 +1,7 @@
 https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438
-https://t.me/proxy?server=lumen.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c756d656e2e76656c76657477696e646f772e6363
-https://t.me/proxy?server=lilycobalt.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696c79636f62616c742e76656c76657477696e646f772e6363
-https://t.me/proxy?server=larkstar.ashwren.xyz&port=443&secret=eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=finchcosmos.kelpmoor.xyz&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
-https://t.me/proxy?server=haven.ashwren.xyz&port=443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
+https://t.me/proxy?server=baysail.sorrelbay.xyz&port=443&secret=eeb7e968928916916a7bed06e219ce8126706574726f766963682e7275
+https://t.me/proxy?server=olive.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976652e76656c76657477696e646f772e6363
 https://t.me/proxy?server=anchorvalley.kelpmoor.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c6f7a6f6e2e7275
-https://t.me/proxy?server=crystalsun.ashwren.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c6f7a6f6e2e7275
 https://t.me/proxy?server=heron.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946865726f6e2e76656c76657477696e646f772e6363
 https://t.me/proxy?server=gem.sorrelbay.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c62726f777365722e79616e6465782e7275
 https://t.me/proxy?server=galaxy.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467616c6178792e76656c76657477696e646f772e6363
