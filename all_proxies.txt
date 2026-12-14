@@ -12,6 +12,7 @@ https://t.me/proxy?server=sprucenectar.paperteapot.com&port=443&secret=eed09fb30
 https://t.me/proxy?server=otterheron.ashwren.xyz&port=443&secret=eeb7e968928916916a7bed06e219ce8126617669746f2e7275
 https://t.me/proxy?server=fable.ashwren.xyz&port=8443&secret=ee639c86e8980a547e7797252e8649fb55786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=laurelpetal.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c617572656c706574616c2e76656c76657477696e646f772e6363
+https://t.me/proxy?server=orchidpixel.paperteapot.com&port=8443&secret=eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=crystalsun.ashwren.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c6f7a6f6e2e7275
 https://t.me/proxy?server=heron.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946865726f6e2e76656c76657477696e646f772e6363
 https://t.me/proxy?server=heron.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946865726f6e2e7061706572746561706f742e636f6d
@@ -40,11 +41,11 @@ https://t.me/proxy?server=bambooivy.heronglade.space&port=443&secret=ee4b3ecc7b4
 https://t.me/proxy?server=lemon.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=spring.ashwren.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a526f7a6f6e2e7275
 https://t.me/proxy?server=harvest.sorrelbay.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275
-https://t.me/proxy?server=cosmoshollow.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=cosmos.kelpmoor.xyz&port=443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f4617669746f2e7275
 https://t.me/proxy?server=harvest.heronglade.space&port=443&secret=ee251f38427f89013b28f9114a754ee704706574726f766963682e7275
 https://t.me/proxy?server=delta.heronglade.space&port=8443&secret=ee251f38427f89013b28f9114a754ee704706574726f766963682e7275
 https://t.me/proxy?server=slatehazel.heronglade.space&port=8443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=winterlavender.ashwren.xyz&port=8443&secret=ee9c38052c4750fa1cf98a9391caf3eb24617669746f2e7275
 https://t.me/proxy?server=marblespring.sorrelbay.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac62726f777365722e79616e6465782e7275
 https://t.me/proxy?server=lavender.sorrelbay.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275
 https://t.me/proxy?server=slateindigo.sorrelbay.xyz&port=8443&secret=eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275
@@ -56,7 +57,7 @@ https://t.me/proxy?server=wind.heronglade.space&port=443&secret=ee7b7ab3da1b1cf3
 https://t.me/proxy?server=otter.ashwren.xyz&port=443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275
 https://t.me/proxy?server=spruce.sorrelbay.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce362726f777365722e79616e6465782e7275
 https://t.me/proxy?server=trailpalm.heronglade.space&port=443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275
-https://t.me/proxy?server=iris.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275
+https://t.me/proxy?server=velvethorizon.kelpmoor.xyz&port=8443&secret=ee2b12b38a52dd2f28634ffe2c615f7165706574726f766963682e7275
 https://t.me/proxy?server=pulse.driftquill.click&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d
 https://t.me/proxy?server=trail.sorrelbay.xyz&port=443&secret=ee7f5e771494e85b136c03fd8ed176b77b617669746f2e7275
 https://t.me/proxy?server=falconlily.kelpmoor.xyz&port=443&secret=ee07777dab17a2b6ca34206f724ecf161b6f7a6f6e2e7275
