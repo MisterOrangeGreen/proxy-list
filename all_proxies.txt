@@ -1,10 +1,12 @@
 https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438
+https://t.me/proxy?server=reef.kelpmoor.xyz&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275
 https://t.me/proxy?server=basil.sorrelbay.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb8162726f777365722e79616e6465782e7275
 https://t.me/proxy?server=forest.kelpmoor.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb81706574726f766963682e7275
 https://t.me/proxy?server=oasissilk.ashwren.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb81786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=finch.kelpmoor.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb8162726f777365722e79616e6465782e7275
 https://t.me/proxy?server=lumen.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c756d656e2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=forestheron.baysolar.click&port=443&secret=ee1b23e2b8b77686e9178974a63cef7b78666f726573746865726f6e2e626179736f6c61722e636c69636b
+https://t.me/proxy?server=cherrysnow.kelpmoor.xyz&port=443&secret=eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=olive.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976652e76656c76657477696e646f772e6363
 https://t.me/proxy?server=olive.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976652e7061706572746561706f742e636f6d
 https://t.me/proxy?server=marbleharbor.ashwren.xyz&port=443&secret=ee639c86e8980a547e7797252e8649fb556f7a6f6e2e7275
@@ -20,7 +22,6 @@ https://t.me/proxy?server=galaxy.paperteapot.com&port=443&secret=eed09fb30e9ba94
 https://t.me/proxy?server=dunefox.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=bamboo.ashwren.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275
 https://t.me/proxy?server=finchfalcon.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275
-https://t.me/proxy?server=45.12.238.22&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275
 https://t.me/proxy?server=jasmine.kelpmoor.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275
 https://t.me/proxy?server=sapphire.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=robin.sorrelbay.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa95452706574726f766963682e7275
