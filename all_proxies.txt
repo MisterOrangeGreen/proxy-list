@@ -12,6 +12,7 @@ https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726544666c61472e59615a614542614c73594164654c617450726f58792e6363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726544666c61472e59615a614542614c73594164654c617450726f58792e6363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f526544466c61672e59415a414562614c53594144456c617470724f58792e4343
+https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f526544466c61672e59415a414562614c53594144456c617470724f58792e4343
 https://t.me/proxy?server=orchard.quincebarn.com&port=8443&secret=eef1009b1b4f4d08af9634431060e80e2e72697665722e6b657374726f627974652e636f6d
 https://t.me/proxy?server=menu.cedarbakes.com&port=8443&secret=ee28082c3f326f60a2559737e719b5afad6f616b2e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=tables.tamarwood.com&port=8443&secret=ee28082c3f326f60a2559737e719b5afad616c646572706174682e6272656e6b746563682e636f6d
@@ -23,6 +24,7 @@ https://t.me/proxy?server=crust.lanternloaf.com&port=8443&secret=ee56d224a04ab78
 https://t.me/proxy?server=harvest.quincebarn.com&port=8443&secret=ee56d224a04ab7821c408b911fe9905ece72697665722e6b657374726f627974652e636f6d
 https://t.me/proxy?server=tamarwood.com&port=8443&secret=ee445fc09d73521e2cc811c464eebe93b4616c646572706174682e6272656e6b746563682e636f6d
 https://t.me/proxy?server=cedarbakes.com&port=8443&secret=ee445fc09d73521e2cc811c464eebe93b46f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=orchard.quincebarn.com&port=8443&secret=ee2ca8e7cd6d9a3f7e51c619abe9c38d3a72697665722e6b657374726f627974652e636f6d
 https://t.me/proxy?server=pastry.lanternloaf.com&port=8443&secret=ee2ca8e7cd6d9a3f7e51c619abe9c38d3a6865617468706174682e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee0cadff10d214940c11d8c2047aa1ff456f616b2e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=pastry.lanternloaf.com&port=8443&secret=ee0341e96625c8988c5f1f984dc7a966c96865617468706174682e646f726e61766f6c742e636f6d
@@ -31,7 +33,6 @@ https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee80f03093cb42e
 https://t.me/proxy?server=crust.lanternloaf.com&port=8443&secret=ee30cf18da9122e68f7a2c44d8fe1bd46f6865617468706174682e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=tamarwood.com&port=8443&secret=ee3afc4fd0f1071167cb33961402808864616c646572706174682e6272656e6b746563682e636f6d
 https://t.me/proxy?server=cedarbakes.com&port=8443&secret=ee3afc4fd0f1071167cb339614028088646f616b2e74617276656e6c6f6769632e636f6d
-https://t.me/proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
 https://t.me/proxy?server=brambleoven.com&port=8443&secret=ee3969bdb5490142fe6d6e510a530e73b070696e6572696467652e7061706572746561706f742e636f6d
 https://t.me/proxy?server=thymeladle.com&port=8443&secret=ee3969bdb5490142fe6d6e510a530e73b061736862726f6f6b2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=pastry.lanternloaf.com&port=8443&secret=ee0413462334fee9b94c621ffdcbe7313d6865617468706174682e646f726e61766f6c742e636f6d
@@ -82,3 +83,4 @@ https://t.me/proxy?server=forest.paperteapot.com&port=443&secret=eed09fb30e9ba94
 https://t.me/proxy?server=gavi83.sorrelbay.xyz&port=443&secret=ee26b9ec16854635afb251cb286cd72618617669746f2e7275
 https://t.me/proxy?server=nyra78.ashwren.xyz&port=8443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4617669746f2e7275
 https://t.me/proxy?server=gari91.sorrelbay.xyz&port=443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275
+https://t.me/proxy?server=summit.ashwren.xyz&port=443&secret=eee788e53ce009b9fbd93be151fb3c9667617669746f2e7275
