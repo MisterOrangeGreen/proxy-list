@@ -1,3 +1,4 @@
+https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f526564664c61672e79417a416542416c53596164656c617470524f58792e6343
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f526564664c61672e79417a416542416c53596164656c617470524f58792e6343
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f526564666c41472e79417a616542414c73594164654c615450526f58792e6343
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f526564666c41472e79417a616542414c73594164654c615450526f58792e6343
@@ -14,11 +15,11 @@ https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f524564466c61472e79615a414562416c73796144454c415450724f78592e4363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726544664c41672e59417a414542414c73596164456c415450724f58792e6363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726544664c41672e59417a414542414c73596164456c415450724f58792e6363
+https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564466c41472e79617a616562616c53596164456c617450726f58592e6343
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564466c41472e79617a616562616c53596164456c617450726f58592e6343
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564664c61472e59615a616542416c53596164456c617450524f78592e6363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564664c61472e59615a616542416c53596164456c617450524f78592e6363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726544666c41472e59417a414562616c53796164456c417470724f78592e6363
-https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726544666c41472e59417a414562616c53796164456c417470724f78592e6363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f524564466c41672e79417a616542416c53794144654c415450524f78592e6343
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f524564466c41672e79417a616542416c53794144654c415450524f78592e6343
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61472e79615a616542414c53596164456c417450726f58792e4343
@@ -47,12 +48,11 @@ https://t.me/proxy?server=ashbrook.paperteapot.com&port=443&secret=ee8e1c710afb4
 https://t.me/proxy?server=pine.tarvenlogic.com&port=443&secret=ee3d8ba8401e491a8776436118cc34bee870696e652e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=pinehaven.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65686176656e2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=ashlake.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16173686c616b652e7061706572746561706f742e636f6d
-https://t.me/proxy?server=embercrystal.valencaroast.com&port=8443&secret=eec8c59c69280e0bb57e5f4e90cbf7c876656d6265726372797374616c2e76616c656e6361726f6173742e636f6d
+https://t.me/proxy?server=bay.corvellane.com&port=8443&secret=eea0c4ef5deebda534a084aef9287c01ff6261792e636f7276656c6c616e652e636f6d
 https://t.me/proxy?server=pinemeadow.paperteapot.com&port=443&secret=ee51e77f76e5b82ebb521c946110cdd0e670696e656d6561646f772e7061706572746561706f742e636f6d
 https://t.me/proxy?server=oakbrook.paperteapot.com&port=8443&secret=eea0c4ef5deebda534a084aef9287c01ff6f616b62726f6f6b2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=pine.kestrobyte.com&port=8443&secret=eebb6c6e55a42c1786df22e9ed2433991970696e652e6b657374726f627974652e636f6d
 https://t.me/proxy?server=heathhaven.dornavolt.com&port=8443&secret=eebb6c6e55a42c1786df22e9ed243399196865617468686176656e2e646f726e61766f6c742e636f6d
-https://t.me/proxy?server=pine.tarvenlogic.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c70696e652e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=aldermeadow.brenktech.com&port=8443&secret=ee672d90684641cc6872c26a8df8bb861c616c6465726d6561646f772e6272656e6b746563682e636f6d
 https://t.me/proxy?server=pinemeadow.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656d6561646f772e7061706572746561706f742e636f6d
 https://t.me/proxy?server=pinehaven.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65686176656e2e7061706572746561706f742e636f6d
@@ -63,6 +63,7 @@ https://t.me/proxy?server=pinepath.paperteapot.com&port=8443&secret=ee8e1c710afb
 https://t.me/proxy?server=alderpath.brenktech.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c616c646572706174682e6272656e6b746563682e636f6d
 https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=ee672d90684641cc6872c26a8df8bb861c6d6973742e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=bay.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d
+https://t.me/proxy?server=mosshoney.ashwren.xyz&port=8443&secret=ee801b67c6a7ac77c031e32ba25b838100706574726f766963682e7275
 https://t.me/proxy?server=w2a.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732612e73696c6b67616c6178792e636c69636b
 https://t.me/proxy?server=cherry.ashwren.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275
 https://t.me/proxy?server=startide.ashwren.xyz&port=8443&secret=eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275
@@ -77,6 +78,7 @@ https://t.me/proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c8
 https://t.me/proxy?server=lumen.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=orbit.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275
 https://t.me/proxy?server=thundertopaz.ashwren.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275
+https://t.me/proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665
 https://t.me/proxy?server=onyx.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275
 https://t.me/proxy?server=fable.heronglade.space&port=8443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ottersage.heronglade.space&port=443&secret=eea593bfd0b0ed916bffe6755afa2f85e8706574726f766963682e7275
